@@ -38,6 +38,8 @@ I build web and mobile products end to end: interface, API and database.
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raazzyy&theme=aura" alt="Contributions over the last year" />
 
+<img width="100%" src="https://raw.githubusercontent.com/Raazzyy/Raazzyy/main/profile/snake.svg" alt="Snake eating my contribution graph" />
+
 <img src="https://komarev.com/ghpvc/?username=Raazzyy&label=Profile%20views&color=8b5cf6&style=flat" alt="Profile views" />
 
 </div>
