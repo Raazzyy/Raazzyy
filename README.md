@@ -32,7 +32,7 @@ I build web and mobile products end to end: interface, API and database.
 
 <div align="center">
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api?username=Raazzyy&show_icons=true&rank_icon=default&show=prs_merged&hide=stars,issues,contribs&bg_color=1a1626&title_color=c4a7ff&text_color=d9d2ee&icon_color=8b5cf6&ring_color=8b5cf6&hide_border=true&disable_animations=true" alt="GitHub stats and rank" /> <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs?username=Raazzyy&layout=compact&langs_count=6&bg_color=1a1626&title_color=c4a7ff&text_color=d9d2ee&icon_color=8b5cf6&ring_color=8b5cf6&hide_border=true&disable_animations=true" alt="Top languages" />
+<img width="55%" src="https://raw.githubusercontent.com/Raazzyy/Raazzyy/main/profile/stats.svg" alt="GitHub stats and rank" /> <img width="42%" src="https://raw.githubusercontent.com/Raazzyy/Raazzyy/main/profile/top-langs.svg" alt="Top languages" />
 
 <img height="180" src="https://streak-stats.demolab.com?user=Raazzyy&background=1a1626&ring=8b5cf6&fire=f0abfc&currStreakNum=d9d2ee&sideNums=c4a7ff&currStreakLabel=c4a7ff&sideLabels=d9d2ee&dates=9d93b8&stroke=3b3354&hide_border=true&disable_animations=true" alt="Contribution streak" />
 
