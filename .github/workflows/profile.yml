@@ -37,7 +37,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=Raazzyy&layout=compact&langs_count=6&bg_color=1a1626&title_color=c4a7ff&text_color=d9d2ee&hide_border=true
+          options: username=Raazzyy&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&bg_color=1a1626&title_color=c4a7ff&text_color=d9d2ee&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
